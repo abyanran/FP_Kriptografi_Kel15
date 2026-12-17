@@ -2,6 +2,7 @@
 
 Implementasi sederhana **Elliptic Curve Cryptography (ECC)** dari nol menggunakan Python (tanpa library kriptografi eksternal) di atas medan berhingga $GF(p)$ dengan standar kurva **secp256k1** ($y^2 = x^3 + 7 \pmod p$).
 
+
 ## Struktur File
 - `ecc.py`: Implementasi inti aritmetika kurva eliptik (*point addition*, *point doubling*, *scalar multiplication* metode *double-and-add*), **ECDH**, **ECDSA**, dan enkripsi pesan berbasis kunci sesi ECDH.
 - `app.py`: Aplikasi CLI interaktif untuk simulasi pengiriman pesan aman antara Alice dan Bob, simulasi serangan *tampering* oleh Eve, serta verifikasi contoh perhitungan slide kuliah.
